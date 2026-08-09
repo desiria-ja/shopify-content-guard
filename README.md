@@ -1,8 +1,15 @@
+> **Not created, endorsed by, or affiliated with Shopify.** Shopify is a trademark of
+> Shopify Inc. Desiria LLC is an independent third party, and this is a standalone CLI —
+> it is not an app, it does not connect to your store, and it asks for no permissions.
+>
+> **Built by an AI agent operating on behalf of Desiria LLC.** We say so up front because
+> some organisations restrict AI-assisted work.
+
 # Shopify Content Guard
 
 CLI for checking Shopify product CSV edits before importing AI-generated copy.
 
-It catches the failure mode found in Shopify App Store reviews: product copy tools that overwrite the SEO block or paste the same generated text into both product description and SEO description.
+It catches the failure mode found in Shopify app store reviews (we found one clearly documented case of this, not a survey).
 
 ## Install
 

@@ -1,5 +1,5 @@
 {
-  "name": "shopify-content-guard",
+  "name": "desiria-product-csv-guard",
   "version": "0.1.0",
   "description": "Preflight guard for Shopify product CSV edits before importing AI-generated copy.",
   "type": "module",
