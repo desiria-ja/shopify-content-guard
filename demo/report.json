@@ -1,0 +1,43 @@
+{
+  "ok": false,
+  "summary": {
+    "beforeRows": 1,
+    "afterRows": 1,
+    "failCount": 2,
+    "warnCount": 0,
+    "rollbackRows": 1
+  },
+  "fields": {
+    "before": {
+      "handle": "Handle",
+      "title": "Title",
+      "description": "Body (HTML)",
+      "seoTitle": "SEO Title",
+      "seoDescription": "SEO Description"
+    },
+    "after": {
+      "handle": "Handle",
+      "title": "Title",
+      "description": "Body (HTML)",
+      "seoTitle": "SEO Title",
+      "seoDescription": "SEO Description"
+    }
+  },
+  "risks": [
+    {
+      "code": "seo_description_changed",
+      "severity": "fail",
+      "rowNumber": 2,
+      "handle": "linen-shirt",
+      "message": "SEO description changed without --allow-seo."
+    },
+    {
+      "code": "description_copied_to_seo",
+      "severity": "fail",
+      "rowNumber": 2,
+      "handle": "linen-shirt",
+      "message": "Product description and SEO description are identical."
+    }
+  ],
+  "checksum": "01d54fa7a440a7b5677d1e3be78c5757d4a42b9897f84ec9d1342e9a3809bd83"
+}

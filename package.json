@@ -1,0 +1,16 @@
+{
+  "name": "shopify-content-guard",
+  "version": "0.1.0",
+  "description": "Preflight guard for Shopify product CSV edits before importing AI-generated copy.",
+  "type": "module",
+  "bin": {
+    "shopify-content-guard": "./bin/shopify-content-guard.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}
